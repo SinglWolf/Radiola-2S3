@@ -1,0 +1,30 @@
+CompileFlags:
+  BuiltinHeaders: QueryDriver
+---
+CompileFlags:
+  Add:
+    - "-Wall"
+    - "-Wextra"
+#    - "-isystemC:/Users/Alexander/.platformio/packages/toolchain-xtensa-esp-elf/xtensa-esp-elf/include/c++/14.2.0/xtensa-esp-elf/"
+#    - "-isystemC:/Users/Alexander/.platformio/packages/toolchain-xtensa-esp-elf/lib/gcc/xtensa-esp-elf/14.2.0/include/"
+#    - "-isystemC:/Users/Alexander/.platformio/packages/toolchain-xtensa-esp-elf/xtensa-esp-elf/include/c++/14.2.0/"
+#    - "-isystemC:/Users/Alexander/.platformio/packages/toolchain-xtensa-esp-elf/xtensa-esp-elf/include/"
+#    - "-isystemC:/Users/Alexander/.platformio/packages/framework-arduinoespressif32/cores/esp32/"
+    - "-Wunused-variable"
+    - "-Wunused-function"
+    - "-Wno-unused-parameter"
+    - "-Wno-reserved-identifier"
+  Remove:
+    - "-misc-unused-parameters"
+    - "-mfix-esp32-psram-cache-issue"
+    - "-fno-shrink-wrap"
+    - "-fno-tree-switch-conversion"
+    - "-fstrict-volatile-bitfields"
+    - "-mdisable-hardware-atomics"
+Index:
+    Background: Build
+    StandardLibrary: true
+Diagnostics:
+  ClangTidy:
+    Remove: [misc-unused-parameters, bugprone-reserved-identifier]
+  Suppress: [reserved_identifier]

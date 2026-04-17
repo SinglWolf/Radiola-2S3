@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"clangd.arguments": [
+			"--compile-commands-dir=c:\\Users\\Alexander\\Documents\\GitHub\\arduino-blink",
+			"--query-driver=C:\\Users\\Alexander\\.platformio\\packages\\toolchain-*\\bin\\*,C:\\Users\\Alexander\\.platformio\\packages\\tool-*\\bin\\*"
+		],
+		"clangd.path": "C:\\Users\\Alexander\\.platformio\\packages\\tool-clangd-esp\\bin\\clangd.exe"
+	}
+}

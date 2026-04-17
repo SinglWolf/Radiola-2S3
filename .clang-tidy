@@ -1,0 +1,23 @@
+---
+Checks: >
+  misc-unused-*,
+  bugprone-*,
+  clang-analyzer-*,
+  performance-*,
+  modernize-*,
+  -modernize-use-std-print,
+  -modernize-use-trailing-return-type,
+  -bugprone-easily-swappable-parameters,
+  -modernize-avoid-c-arrays
+
+#HeaderFilterRegex: 'src/.*'
+
+# If your Clang version doesn't support ExtraArgsBefore, use standard ExtraArgs
+# with correct paths for your toolchain (e.g., 5.5.2)
+ExtraArgs:
+  - "-Qunused-arguments"
+  - "-fms-extensions"
+  - "-Wno-unknown-argument"
+
+WarningsAsErrors: ''
+InheritParentConfig: true # Added for potential compatibility
